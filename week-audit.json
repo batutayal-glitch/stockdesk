@@ -1,14 +1,11 @@
 {
- "retrieved_at": "2026-12-31T07:32:56.279753+08:00",
+ "retrieved_at": "2027-01-01T04:58:12.691988+08:00",
  "log": [
-  "價量／指數：2026-11-28 ～ 2026-12-31",
-  "  ! https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock 失敗（The read operation timed out），6 秒後重試",
-  "法人／融資／借券：2026-12-28",
+  "價量／指數：2026-11-29 ～ 2027-01-01",
   "法人／融資／借券：2026-12-29",
-  "  ! https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade 失敗（The read operation timed out），6 秒後重試",
-  "  ! https://www.tpex.org.tw/www/zh-tw/margin/balance 失敗（The read operation timed out），6 秒後重試",
   "法人／融資／借券：2026-12-30",
   "法人／融資／借券：2026-12-31",
-  "集保 2026-12-24：取得 14 檔"
+  "法人／融資／借券：2027-01-01",
+  "集保 2026-12-31：取得 14 檔"
  ]
 }
